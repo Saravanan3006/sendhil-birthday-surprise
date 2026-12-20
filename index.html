@@ -1,0 +1,215 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Tom's Magical Birthday 💙</title>
+
+<link rel="stylesheet" href="style.css">
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="stars"></div>
+
+<!-- PAGE 1: WELCOME -->
+
+<section class="screen active" id="welcome">
+
+    <h1>Welcome, Sendhil! 💙</h1>
+
+    <h2>A Magical Surprise Is Waiting For You</h2>
+
+    <p>Something beautiful has been created just for you.</p>
+
+    <button onclick="showScreen('mission')">
+        START YOUR JOURNEY
+    </button>
+
+</section>
+
+
+<!-- PAGE 2: BIRTHDAY MISSION -->
+
+<section class="screen" id="mission">
+
+    <h1>🚀 BIRTHDAY MISSION</h1>
+
+    <h2>Birthday Boy Sendhil, Your Adventure Begins!</h2>
+
+    <p>Your mission is to discover all the surprises.</p>
+
+    <button onclick="showScreen('quiz')">
+        ACCEPT MISSION
+    </button>
+
+</section>
+
+
+<!-- PAGE 3: SECRET CHALLENGE -->
+
+<section class="screen" id="quiz">
+
+    <h1>🔐 SECRET CHALLENGE</h1>
+
+    <h2>Let's Test Your Memory!</h2>
+
+    <p>What is your favourite ?</p>
+
+    <input
+        type="text"
+        id="answer"
+        placeholder="Type your answer"
+    >
+
+    <br>
+
+    <button onclick="checkAnswer()">
+        UNLOCK
+    </button>
+
+    <p id="result"></p>
+
+</section>
+
+
+<!-- PAGE 4: VIRTUAL GIFT -->
+
+<section class="screen" id="gift">
+
+    <h1>🎁 A GIFT FOR TOM</h1>
+
+    <p>Something special is waiting inside!</p>
+
+    <div
+        class="gift"
+        onclick="openGift()"
+        id="giftBox"
+    >
+        🎁
+    </div>
+
+    <h2 id="giftMessage"></h2>
+
+    <button onclick="showScreen('gallery')">
+        NEXT SURPRISE
+    </button>
+
+</section>
+
+
+<!-- PAGE 5: MEMORY GALLERY -->
+
+<section class="screen" id="gallery">
+
+    <h1>📸 MEMORY GALLERY</h1>
+
+    <h2>Our Beautiful Memories</h2>
+
+    <p>Every memory makes life beautiful.</p>
+
+    <div id="photoGallery">
+    <img src="photos/photo1.jpeg" alt="Memory 1">
+    <img src="photos/memory2.jpeg/memory2.jpeg" alt="Memory 2">
+    <img src="photos/memory3.jpeg/memory3.jpeg" alt="Memory 3">
+</div>
+
+    <button onclick="showScreen('letter')">
+        READ YOUR LETTER
+    </button>
+
+</section>
+
+
+<!-- PAGE 6: BIRTHDAY LETTER -->
+
+<section class="screen" id="letter">
+
+    <h1>💌 A SPECIAL LETTER</h1>
+
+    <div class="letterBox">
+
+        <p>
+            Dear Sendhil,
+
+            <br><br>
+
+            Wishing you a wonderful birthday!
+
+            May your life always bloom with happiness,
+            friendship, success and beautiful memories
+            You’re a combination of a second dad, big brother, and best friend. Happy birthday, unko!
+.
+
+            <br><br>
+
+            Keep smiling and keep shining!
+
+            <br><br>
+
+            Happy Birthday! 🌸💙
+        </p>
+
+    </div>
+
+    <h2>💙 Sendhil, Write Your Message!</h2>
+
+    <textarea
+        id="sendhilMessage"
+        placeholder="Write your birthday thoughts here..."
+        rows="5"
+    ></textarea>
+
+    <br>
+
+    <button onclick="saveMessage()">
+        SAVE MY MESSAGE
+    </button>
+
+    <p id="savedMessage"></p>
+
+    <button onclick="showScreen('finale')">
+        FINAL SURPRISE
+    </button>
+
+</section>
+
+
+<!-- PAGE 7: GRAND FINALE -->
+
+<section class="screen" id="finale">
+
+    <h1>🎂 Happy Birthday Sendhil! 🎉</h1>
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <h2>Best birthday wishes to the man who does it all. I love you so much, uncle!</h2>
+
+    <p>Wishing you happiness today and always.</p>
+
+    </div>
+
+    <button onclick="celebrate()">
+        CELEBRATE!
+    </button>
+
+    <h2 id="celebration"></h2>
+
+</section>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+```
+
+\</body>
+
+\</html>
